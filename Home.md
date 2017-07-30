@@ -1,21 +1,21 @@
 # RTCs
 * [DS3231](../wiki/DS3231)
-* DS1307
+* [DS1307](../wiki/DS1307)
 
 
 # Functions
 ## Set Functions
-* setDay();
-* setMonth();
-* setYear();
-* setHour();
-* setMinute();
-* setSecond();
+* [setDay();](..wiki/setDay())
+* [setMonth();](..wiki/setDay())
+* [setYear();](..wiki/setDay())
+* [setHour();](..wiki/setDay())
+* [setMinute();](..wiki/setDay())
+* [setSecond();](..wiki/getDay())
 
 ## Get Functions
-* getDay();
-* getMonth();
-* getYear();
-* getHour();
-* getMinute();
-* getSecond();
+* [getDay();](..wiki/getDay())
+* [getMonth();](..wiki/getDay())
+* [getYear();](..wiki/getDay())
+* [getHour();](..wiki/getDay())
+* [getMinute();](..wiki/getDay())
+* [getSecond();](..wiki/getDay())
