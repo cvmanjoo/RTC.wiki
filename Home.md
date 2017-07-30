@@ -1,6 +1,7 @@
 # RTCs
+* [DS3231](https://github.com/cvmanjoo/RTC/wiki/DS3231)
 * DS1307
-* DS3231
+
 
 # Functions
 ## Set Functions
