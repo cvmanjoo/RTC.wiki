@@ -1,5 +1,3 @@
-# setDay()
-
 ### Description
 This method sets day on RTC, input parameter can be vary from 1 to 31
 
