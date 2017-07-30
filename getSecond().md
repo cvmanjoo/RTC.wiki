@@ -2,7 +2,9 @@
 This method return current seconds read on RTC.
 
 ### Syntax
-`getSecond(Second)`
+````Arduino
+getSecond(Second);
+````
 
 ### Parameters
 None

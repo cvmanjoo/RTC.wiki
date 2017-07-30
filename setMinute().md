@@ -2,7 +2,9 @@
 This methods sets minute on RTC, input parameter can be vary from 0 to 59.
 
 ### Syntax
-`setMinute(minute)`
+````Arduino
+setMinute(minute);
+````
 
 ### Parameters
 unsigned int minute

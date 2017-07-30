@@ -2,7 +2,9 @@
 This method returns month read on RTC.
 
 ### Syntax
-`getMonth(Month)`
+````Arduino
+getMonth(Month);
+````
 
 ### Parameters
 None

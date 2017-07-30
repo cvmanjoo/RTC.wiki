@@ -2,7 +2,9 @@
 This method returns year read on RTC.
 
 ### Syntax
-`getYear(year)`
+````Arduino
+getYear(year);
+````
 
 ### Parameters
 None

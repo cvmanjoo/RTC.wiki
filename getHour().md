@@ -2,7 +2,9 @@
 This method return current hours read on RTC.
 
 ### Syntax
-`getHour(Hour)`
+````Arduino
+getHour(Hour);
+````
 
 ### Parameters
 None
