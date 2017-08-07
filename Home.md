@@ -4,6 +4,9 @@
 
 
 # Functions
+
+    Functions that should work with all RTCs
+
 ## Set Functions
 * [setDay();](../wiki/setDay())
 * [setMonth();](../wiki/setDay())
@@ -11,6 +14,9 @@
 * [setHour();](../wiki/setDay())
 * [setMinute();](../wiki/setDay())
 * [setSecond();](../wiki/getDay())
+* [setTime();](../wiki/setTime())
+* [setDate();](../wiki/setDate())
+
 
 ## Get Functions
 * [getDay();](../wiki/getDay())
@@ -19,3 +25,4 @@
 * [getHour();](../wiki/getDay())
 * [getMinute();](../wiki/getDay())
 * [getSecond();](../wiki/getDay())
+* [getEpoch();](../wiki/getEpoch())
