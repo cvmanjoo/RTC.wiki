@@ -3,7 +3,7 @@ This method return current minutes read on RTC.
 
 ### Syntax
 ````Arduino
-getMinute(Minute);
+RTC.getMinute(Minute);
 ````
 
 ### Parameters

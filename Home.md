@@ -5,7 +5,12 @@
 
 # Functions
 
-    Functions that should work with all RTCs
+Functions that should work with all RTCs
+
+## Status Functions
+* [isRunning();](../wiki/isRunning())
+* [startClock();](../wiki/startClock())
+* [stopClock();](../wiki/stopClock())
 
 ## Set Functions
 * [setDay();](../wiki/setDay())

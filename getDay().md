@@ -3,7 +3,7 @@ This method returns day read on RTC.
 
 ### Syntax
 ````Arduino
-getDay(Day);
+RTC.getDay(Day);
 ````
 ### Parameters
 None
