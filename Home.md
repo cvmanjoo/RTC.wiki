@@ -71,19 +71,19 @@ Functions common with all RTCs.
             <td>Sets week day on RTC</td>
         </tr>
         <tr>
-            <td>setHour(unsigned int)</td>
+            <td>setHours(unsigned int)</td>
             <td>From 0 to 59</td>
             <td>None</td>
             <td>Sets hour on RTC</td>
         </tr>
         <tr>
-            <td>setMinute(unsigned int)</td>
+            <td>setMinutes(unsigned int)</td>
             <td>From 0 to 59</td>
             <td>None</td>
             <td>Sets minute on RTC</td>
         </tr>
         <tr>
-            <td>setSecond(unsigned int)</td>
+            <td>setSeconds(unsigned int)</td>
             <td>From 0 to 59</td>
             <td>None</td>
             <td>Sets second on RTC</td>
@@ -167,19 +167,19 @@ Functions common with all RTCs.
             <td>Gets week day from RTC</td>
         </tr>
         <tr>
-            <td>getHour()</td>
+            <td>getHours()</td>
             <td>None</td>
             <td>unsigned int</td>
             <td>Gets hour from RTC</td>
         </tr>
         <tr>
-            <td>getMinute()</td>
+            <td>getMinutes()</td>
             <td>None</td>
             <td>unsigned int</td>
             <td>Gets minute from RTC</td>
         </tr>
         <tr>
-            <td>getSecond()</td>
+            <td>getSeconds()</td>
             <td>None</td>
             <td>unsigned int</td>
             <td>Gets second from RTC</td>
